@@ -38,3 +38,12 @@ Baseline: approved dark navy / slate / orange / off-white design; original trans
 - Do not change approved dark theme or original artwork without user request.
 - Do not invent event dates, affiliations, performers, or organizational status.
 - Keep all source assets and cumulative project decisions in GitHub.
+
+## Implementation progress — December 29, 2026
+- Created all six HTML pages: Home, Events, Past Events, Gallery, About, Get Involved.
+- Added shared CSS and JavaScript plus canonical data/events.json. Events are sorted and classified as upcoming/past by local date.
+- Confirmed January event is **Buy a Bag** at Scottish Dave’s, raising contributions to purchase sleeping bags and coats for Downtown Evening Soup Kitchen (DESK) in New Haven.
+- Added and verified all four original February 8 Spruce Coffee photos in this branch (commit e34f9c0); verified all three original event flyers.
+- Gallery has descriptive alt text, responsive layout, and native-dialog enlargement; the Spruce Coffee past-event card links to its gallery section.
+- GitHub source verification passed for page files and photo/flyer assets. Browser rendering, mobile interaction, and end-to-end event loading still require live preview testing; do not mark release approved until completed.
+- Main branch remains the published site; do not merge without review.
