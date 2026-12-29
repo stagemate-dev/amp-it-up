@@ -1,0 +1,38 @@
+[
+  {
+    "id": "buy-a-bag-2027",
+    "title": "Buy a Bag",
+    "date": "2027-01-17",
+    "date_label": "Sunday, January 17, 2027",
+    "venue": "Scottish Dave’s",
+    "address": "24 E Main St, Clinton, CT",
+    "time": "Doors 4 PM · Music 4:30 PM",
+    "description": "Help purchase sleeping bags and coats for donation to Downtown Evening Soup Kitchen (DESK) in New Haven. Live music from Faculty Lounge, Elm City Collective, Raglan Ramblers, The Sandy Clams, and The Rezistors, plus raffles and Mixtape Bingo.",
+    "flyer": "assets/images/flyers/scottish-daves.webp",
+    "flyer_alt": "Original flyer for the Buy a Bag event at Scottish Dave’s"
+  },
+  {
+    "id": "care-out-loud-2026",
+    "title": "Care Out Loud",
+    "date": "2026-04-19",
+    "date_label": "April 19, 2026",
+    "venue": "Spruce Coffee",
+    "time": "6–9:30 PM",
+    "description": "Community mic night featuring art, music, storytelling and community voices in support of Planned Parenthood.",
+    "flyer": "assets/images/flyers/care-out-loud.webp",
+    "flyer_alt": "Care Out Loud community event flyer"
+  },
+  {
+    "id": "music-and-more-2026",
+    "title": "Music & More — Benefit Clothing Drive",
+    "date": "2026-02-08",
+    "date_label": "February 8, 2026",
+    "venue": "Spruce Coffee",
+    "address": "952 State St, New Haven, CT",
+    "time": "Noon–4 PM",
+    "description": "Music and warm-clothing donations supporting Downtown Evening Soup Kitchen (DESK) in New Haven.",
+    "flyer": "assets/images/flyers/spruce-clothing-drive.webp",
+    "flyer_alt": "Music and More benefit clothing drive flyer",
+    "gallery": "gallery.html#spruce-heading"
+  }
+]

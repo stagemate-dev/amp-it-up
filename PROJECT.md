@@ -42,3 +42,11 @@ Home, upcoming events, past events, About, and get involved. GitHub Pages hosts 
 
 ## Immediate next work
 Commit the original image files under assets/images, replace the existing text-based brand with the real logo, add real event imagery, and confirm archive years and organizational naming. Test and verify the live GitHub Pages deployment.
+
+
+## Multi-page site release — December 29, 2026
+- Six pages: index.html, events.html, past-events.html, gallery.html, about.html, get-involved.html.
+- Shared styling and events renderer at assets/css/style.css and assets/js/site.js; data/events.json canonical events.
+- Four original February 8, 2026 Spruce Coffee photos committed under assets/images/photos/spruce-2026-02-08/.
+- January 17, 2027 event title is Buy a Bag, held at Scottish Dave’s; donations purchase sleeping bags and coats for DESK in New Haven.
+- Static checks: HTML structure, internal page targets, JSON parse and event fields, image existence, shared CSS, gallery references passed. Browser visual verification pending after deployment.
