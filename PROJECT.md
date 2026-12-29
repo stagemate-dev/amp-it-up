@@ -1,0 +1,39 @@
+# AMP website — project record
+
+## Purpose
+Build and maintain a free, accessible, mobile-friendly public website for the volunteer community arts and music group operating in the Greater New Haven / Connecticut Shoreline area.
+
+## Source of truth
+This GitHub repository is the authoritative home for the website code, content decisions, project documentation, and original approved assets. Commit meaningful changes with descriptive messages. Never represent an uncommitted change as deployed.
+
+## Branding decisions
+- The actual user-provided orange guitar amplifier logo on navy background is the primary brand asset. Do **not** recreate its lettering as ordinary heading text or replace it with generated artwork.
+- The artwork contains “AMP it UP!”, “POWERED BY THE PEOPLE”, and “Community Action Through Art, Music & Performance.”
+- **Unresolved:** the group's official organizational name may be “AMP” or “AMP it UP.” Confirm before formalizing the name in prose. “Artists and Musicians for Progress” is the expansion previously provided.
+- Use the logo as an image in the site header and homepage.
+
+## Editorial rules
+- Only include verified AMP-organized or AMP-co-organized events in the official archive. A Facebook group post alone does not establish AMP involvement.
+- The Café RYB Ives Toy Drive is **not** an AMP event and must not be archived as such.
+- Do not invent years, dates, organizers, charitable outcomes, or impact figures.
+- Keep past-event candidates provisional until event identity and date are verified.
+- Facebook group: https://www.facebook.com/groups/2086770375409105
+- The group is ad hoc; do not claim formal nonprofit/501(c)(3) status.
+
+## User-provided media — 2026-12-28
+Files supplied in chat (original images; preserve them without AI edits):
+- AMP(1).webp — official amplifier logo.
+- AMP_Crew(1).webp — group photo; the standing man in the background is not a member.
+- cafe9(1).webp — Café Nine exterior with AMP banner.
+- Lisa(1).webp — drummer at AMP event.
+- PlannedParenthood(1).webp — Care Out Loud flyer (April 19; year unverified).
+- ScottishDaves(1).webp — benefit flyer; date unverified.
+- Spruce(1).webp — February 8 coat/warm clothing drive flyer; year unverified.
+- SteveR(1).webp — musician performing in front of AMP banner.
+These image bytes were uploaded to the conversation; their presence in this documentation does **not** mean they are committed to GitHub. Check the repository before making that claim.
+
+## Site scope
+Home, upcoming events, past events, About, and get involved. GitHub Pages hosts a static site from main/root; avoid paid infrastructure. Maintain mobile responsiveness, accessible image alt text, and fast loading.
+
+## Immediate next work
+Commit the original image files under assets/images, replace the existing text-based brand with the real logo, add real event imagery, and confirm archive years and organizational naming. Test and verify the live GitHub Pages deployment.
