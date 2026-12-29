@@ -43,6 +43,8 @@
     "venue": "Café Nine",
     "address": "New Haven, CT",
     "description": "AMP's inaugural community benefit event supporting Integrated Refugee & Immigrant Services (IRIS).",
-    "gallery": "gallery.html#cafe-nine-heading"
+    "gallery": "gallery.html#cafe-nine-heading",
+    "flyer": "assets/images/photos/cafe-nine/cafe9-withiris.webp",
+    "flyer_alt": "Photograph from AMP's inaugural Café Nine benefit for IRIS"
   }
 ]
