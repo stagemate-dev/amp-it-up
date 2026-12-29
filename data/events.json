@@ -42,9 +42,10 @@
     "date_label": "Sunday, June 29, 2025",
     "venue": "Café Nine",
     "address": "New Haven, CT",
-    "description": "AMP's inaugural community benefit event supporting Integrated Refugee & Immigrant Services (IRIS).",
+    "description": "AMP's inaugural community benefit event supporting Integrated Refugee & Immigrant Services (IRIS). Free admission. Ages 18+; under 18 with a parent.",
     "gallery": "gallery.html#cafe-nine-heading",
     "flyer": "assets/images/photos/cafe-nine/cafe9-withiris.webp",
-    "flyer_alt": "Photograph from AMP's inaugural Café Nine benefit for IRIS"
+    "flyer_alt": "Photograph from AMP's inaugural Café Nine benefit for IRIS",
+    "time": "3–10 PM"
   }
 ]
