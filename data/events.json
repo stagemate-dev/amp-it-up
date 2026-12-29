@@ -34,5 +34,15 @@
     "flyer": "assets/images/flyers/spruce-clothing-drive.webp",
     "flyer_alt": "Music and More benefit clothing drive flyer",
     "gallery": "gallery.html#spruce-heading"
+  },
+  {
+    "id": "cafe-nine-iris-2025",
+    "title": "AMP’s First Event — Benefit for IRIS",
+    "date": "2025-06-29",
+    "date_label": "Sunday, June 29, 2025",
+    "venue": "Café Nine",
+    "address": "New Haven, CT",
+    "description": "AMP's inaugural community benefit event supporting Integrated Refugee & Immigrant Services (IRIS).",
+    "gallery": "gallery.html#cafe-nine-heading"
   }
 ]
