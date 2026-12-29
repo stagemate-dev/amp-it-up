@@ -13,7 +13,7 @@
 <figure class="photo-card"><a href="assets/images/photos/spruce-2026-02-08/stever.jpg" data-lightbox><img src="assets/images/photos/spruce-2026-02-08/stever.jpg" alt="Seated guitarist performing in front of an AMP banner" loading="lazy"></a><figcaption>Music for a community cause</figcaption></figure>
 </div></section><p><a class="back" href="index.html#past">← Back to AMP events</a></p></main>
 <dialog id="viewer" aria-label="Enlarged event photograph"><button type="button" id="close-viewer">Close photo</button><img id="viewer-image" alt=""></dialog>
-<footer><div class="wrap"><strong>AMP</strong> · Artists and Musicians for Progress<br><small>Powered by the People · Greater New Haven &amp; Connecticut Shoreline</small></div></footer>
+<footer><div class="wrap"><strong>AMP</strong> · Artists and Musicians for Progress<br><small>Powered by the People · Greater New Haven &amp; Connecticut Shoreline</small><p><a href="https://www.facebook.com/groups/2086770375409105" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/ampitupnh/" target="_blank" rel="noopener noreferrer">Instagram</a></p></div></footer>
 <script>
 const viewer=document.getElementById('viewer'), enlarged=document.getElementById('viewer-image');document.querySelectorAll('[data-lightbox]').forEach(link=>link.addEventListener('click',event=>{if(typeof viewer.showModal!=='function')return;event.preventDefault();enlarged.src=link.href;enlarged.alt=link.querySelector('img').alt;viewer.showModal()}));document.getElementById('close-viewer').addEventListener('click',()=>viewer.close());viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
 </script></body></html>
