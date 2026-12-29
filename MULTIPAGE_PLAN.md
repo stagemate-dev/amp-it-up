@@ -22,7 +22,7 @@ Baseline: approved dark navy / slate / orange / off-white design; original trans
 - Cache policy: GitHub Pages controls response headers; use versioned asset filenames/URLs and deployment verification. Do not promise zero HTML caching.
 
 ## Confirmed event records
-- 2027-01-17 Scottish Dave's benefit, 24 E Main St, Clinton CT. Doors 4 PM; music 4:30 PM. Flyer assets/images/flyers/scottish-daves.webp. Supporting DESK. Faculty Lounge, Elm City Collective, Raglan Ramblers, The Sandy Clams, The Rezistors.
+- 2027-01-17 Buy a Bag event at Scottish Dave's, 24 E Main St, Clinton CT. Doors 4 PM; music 4:30 PM. Flyer assets/images/flyers/scottish-daves.webp. Patrons contribute toward purchasing sleeping bags and coats to donate to DESK. Faculty Lounge, Elm City Collective, Raglan Ramblers, The Sandy Clams, The Rezistors.
 - 2026-04-19 Care Out Loud, Spruce Coffee, 6–9:30 PM, benefit for Planned Parenthood.
 - 2026-02-08 Music & More clothing drive, Spruce Coffee, noon–4 PM, benefiting DESK. Four newly supplied photos (AMP(2).webp, chrisand.webp, Seth.webp, stever.jpg) belong to this event; upload and commit binary assets before using in pages.
 
