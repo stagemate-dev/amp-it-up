@@ -13,4 +13,20 @@
 <section id="about"><div class="wrap about"><div><div class="eyebrow">Who we are</div><h2>About AMP</h2><p>AMP is an ad hoc group organizing periodic events in the New Haven area to benefit humanitarian causes, create awareness, and bring you some top-notch entertainment in the process.</p><p>All are welcome, and we invite your ideas. Whether you're an artist, musician, organizer, or neighbor, there's room to be part of the community.</p></div><div class="about-logo"><img src="assets/images/amp-logo.webp?v=20261228-5" alt="Official AMP it UP! amplifier logo — Powered by the People" width="700" height="331" loading="lazy"></div></div></section>
 <section aria-label="Photos from AMP events"><div class="wrap"><div class="eyebrow">Community moments</div><h2>Music brings us together</h2><div class="photo-strip"><img src="assets/images/photos/cafe-nine.webp?v=20261228-2" alt="Café Nine with an AMP banner" loading="lazy"><img src="assets/images/photos/drummer.webp?v=20261228-2" alt="Drummer performing at an AMP event" loading="lazy"><img src="assets/images/photos/spruce-performance.webp?v=20261228-2" alt="Acoustic musician performing at Spruce Coffee with an AMP banner" loading="lazy"></div></div></section>
 <section id="connect" class="band"><div class="wrap"><div class="eyebrow">Get involved</div><h2>Bring your ideas. Bring your energy.</h2><p class="intro">Have a cause, performance idea, or a way to help? Join the conversation with AMP on Facebook.</p><a class="button" href="https://www.facebook.com/groups/2086770375409105" target="_blank" rel="noopener noreferrer">Connect with AMP ↗</a></div></section></main>
-<footer><div class="wrap"><strong>AMP</strong> · Artists and Musicians for Progress<br><small>Powered by the people · Greater New Haven &amp; Connecticut Shoreline</small></div></footer></body></html>
+<footer><div class="wrap"><strong>AMP</strong> · Artists and Musicians for Progress<br><small>Powered by the people · Greater New Haven &amp; Connecticut Shoreline</small></div></footer><script>
+/* GitHub Pages sets its own HTML cache headers. Refresh image URLs per visit,
+   including back/forward-cache restores, so browsers request fresh artwork. */
+(function(){
+  function refreshImages(){
+    var stamp=Date.now().toString();
+    document.querySelectorAll('img[src^="assets/images/"]').forEach(function(img){
+      var u=new URL(img.getAttribute('src'),document.baseURI);
+      u.searchParams.set('fresh',stamp);
+      img.src=u.href;
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',refreshImages,{once:true});
+  else refreshImages();
+  window.addEventListener('pageshow',function(e){if(e.persisted)refreshImages()});
+})();
+</script></body></html>
